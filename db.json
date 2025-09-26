@@ -1,0 +1,116 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "type": "income",
+      "amount": 5000,
+      "category": "Crop Sales",
+      "note": "Sold maize at market",
+      "date": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "amount": 1200,
+      "category": "Fertilizer",
+      "note": "Bought DAP fertilizer",
+      "date": "2025-09-03"
+    },
+    {
+      "id": 3,
+      "type": "income",
+      "amount": 3000,
+      "category": "Milk Sales",
+      "note": "Sold milk to local dairy",
+      "date": "2025-09-05"
+    },
+    {
+      "id": 4,
+      "type": "expense",
+      "amount": 800,
+      "category": "Animal Feed",
+      "note": "Purchased feed for cows",
+      "date": "2025-09-07"
+    },
+    {
+      "id": 5,
+      "type": "income",
+      "amount": 4500,
+      "category": "Egg Sales",
+      "note": "Sold eggs to neighbors",
+      "date": "2025-09-10"
+    },
+    {
+      "id": 6,
+      "type": "expense",
+      "amount": 1500,
+      "category": "Seeds",
+      "note": "Bought seeds for planting",
+      "date": "2025-09-12"
+    },
+    {
+      "id": 7,
+      "type": "income",
+      "amount": 2000,
+      "category": "Subsidy",
+      "note": "Received government support",
+      "date": "2025-09-15"
+    },
+    {
+      "id": 8,
+      "type": "expense",
+      "amount": 600,
+      "category": "Transport",
+      "note": "Fuel for delivery truck",
+      "date": "2025-09-17"
+    },
+    {
+      "id": 9,
+      "type": "income",
+      "amount": 3500,
+      "category": "Vegetable Sales",
+      "note": "Sold tomatoes and onions",
+      "date": "2025-09-20"
+    },
+    {
+      "id": 10,
+      "type": "expense",
+      "amount": 1000,
+      "category": "Labor",
+      "note": "Paid farm helpers",
+      "date": "2025-09-22"
+    },
+    {
+      "id": 11,
+      "type": "expense",
+      "amount": 400,
+      "category": "Maintenance",
+      "note": "Repaired water pump",
+      "date": "2025-09-23"
+    },
+    {
+      "id": 12,
+      "type": "income",
+      "amount": 2500,
+      "category": "Fruit Sales",
+      "note": "Sold mangoes and bananas",
+      "date": "2025-09-24"
+    },
+    {
+      "id": "db41",
+      "type": "expense",
+      "amount": 15000,
+      "category": "Farm repairs",
+      "note": "",
+      "date": "2025-09-26"
+    },
+    {
+      "id": "8027",
+      "type": "income",
+      "amount": 5000,
+      "category": "Milk Sales",
+      "note": "Sold milk to local dairy",
+      "date": "2025-09-26"
+    }
+  ]
+}

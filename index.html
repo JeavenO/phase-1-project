@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farm Expense Tracker</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top navigation bar with title and dark mode toggle -->
+  <nav>
+    <h1>🌾 Farm Expense Tracker</h1>
+    <button id="toggle-theme">Switch Colors</button>
+  </nav>
+
+  <main>
+    <!-- Form to add a new transaction -->
+    <section id="form-section">
+      <h2>Add New Transaction</h2>
+      <form id="transaction-form">
+        <!-- Select income or expense -->
+        <select id="type" required>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+
+        <!-- Enter amount -->
+        <input type="number" id="amount" placeholder="Amount in KES" required />
+
+        <!-- Enter category -->
+        <input type="text" id="category" placeholder="Category (e.g. Seeds)" required />
+
+        <!-- Optional note -->
+        <input type="text" id="note" placeholder="Note (optional)" />
+
+        <!-- Buttons to submit or clear the form -->
+        <div class="form-buttons">
+          <button type="submit">Save</button>
+          <button type="reset" id="reset-form">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Buttons to filter transactions -->
+    <section id="filter-section">
+      <h2>Filter Transactions</h2>
+      <button id="show-all">All</button>
+      <button id="show-income">Income Only</button>
+      <button id="show-expense">Expenses Only</button>
+    </section>
+
+    <!-- Summary of totals -->
+    <section id="summary">
+      <h2>Summary</h2>
+      <p>Total Income: <span id="income-total">0</span> KES</p>
+      <p>Total Expenses: <span id="expense-total">0</span> KES</p>
+      <p>Balance: <span id="balance">0</span> KES</p>
+    </section>
+
+    <!-- List of all transactions -->
+    <section id="transactions">
+      <h2>Transaction History</h2>
+      <ul id="transaction-list"></ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Farm Expense Tracker</p>
+  </footer>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
